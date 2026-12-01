@@ -600,25 +600,3 @@ a {
   max-width: 420px;
   margin: 0 auto 22px;
 }
-
-@media (max-width: 700px) {
-  .jh-applications-heading {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-
-  .jh-application-item {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-
-  .jh-application-actions {
-    width: 100%;
-    justify-content: space-between;
-  }
-
-  .jh-application-summary div {
-    min-width: 0;
-    flex: 1;
-  }
-}
