@@ -5,7 +5,7 @@ import Loader from "../components/Loader";
 import ErrorMessage from "../components/ErrorMessage";
 import FilterSidebar from "../components/FilterSideBar";
 
-function Jobs() {
+function Jobs({ savedJobIds, onToggleSavedJob }) {
   const [jobs, setJobs] = useState([]);
   const [searchText, setSearchText] = useState("");
   const [selectedCategory, setSelectedCategory] = useState("All");
@@ -80,7 +80,7 @@ function Jobs() {
             <div className="jh-jobs-grid">
               {filteredJobs.length > 0 ? (
                 filteredJobs.map((job) => (
-                  <JobCard key={job.id} job={job} />
+                 <JobCard key={job.id} job={job} isSaved={savedJobIds.includes(job.id)} onToggleSavedJob={onToggleSavedJob}/>
                 ))
               ) : (
                 <div className="jh-no-results">

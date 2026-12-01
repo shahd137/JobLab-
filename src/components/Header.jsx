@@ -10,6 +10,7 @@ function Header() {
         <nav className={menuOpen ? "jh-nav jh-nav-open" : "jh-nav"}>
           <NavLink to="/" onClick={() => setMenuOpen(false)}>Home</NavLink>
           <NavLink to="/jobs" onClick={() => setMenuOpen(false)}> Find Jobs</NavLink>
+          <NavLink to="/saved-jobs" onClick={() => setMenuOpen(false)}>Saved Jobs</NavLink>
           <NavLink to="/my-applications" onClick={() => setMenuOpen(false)}>My Applications</NavLink>
           <NavLink to="/about" onClick={() => setMenuOpen(false)}>About</NavLink>
           <NavLink to="/contact" onClick={() => setMenuOpen(false)}>Contact</NavLink>
