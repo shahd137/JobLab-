@@ -835,7 +835,6 @@ button {
   outline: 2px solid #ad804c;
   outline-offset: 3px;
 }
-
 .jh-card-line {
   height: 5px;
   background: #77766a;
@@ -852,7 +851,6 @@ button {
   letter-spacing: 1px;
   color: #b9a7ff;
 }
-
 .jh-home-intro {
   display: flex;
   justify-content: space-between;

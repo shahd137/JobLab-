@@ -110,9 +110,7 @@ function JobDetails() {
         ) : submitted ? (
           <div className="jh-application-success">
             <h3>Application submitted!</h3>
-            <p>
-              Your application for {job.title} at {job.company}  has been saved successfully.
-            </p>
+            <p> Your application for {job.title} at {job.company}  has been saved successfully.  </p>
           </div>
         ) : (
           <button className="jh-explore-button" onClick={() => setShowForm(!showForm)}>
